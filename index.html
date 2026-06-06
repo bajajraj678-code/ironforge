@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>IRONFORGE — Forge Your Body. Burn The Weak.</title>
+<meta name="description" content="Aggressive gym training hub for beginner to intermediate lifters. Exercises, perfect form, and animated demos for chest, back, legs, shoulders, core and push." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <a class="brand flicker" href="#top">IRON<span>FORGE</span></a>
+  <nav>
+    <a href="#exercises">Exercises</a>
+    <a href="#programs">Programs</a>
+    <a href="#form">Form</a>
+    <a href="#about">About</a>
+  </nav>
+  <a href="#exercises" class="btn cta-shimmer">Start Training</a>
+</header>
+
+<!-- HERO -->
+<section id="top" class="hero grit">
+  <div class="scan"></div>
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-inner fade-up">
+    <p class="kicker">No excuses · Beginner → Intermediate</p>
+    <h1 class="display">
+      FORGE YOUR <span class="text-stroke">BODY</span>.<br/>
+      BURN THE <span class="ember">WEAK</span>.
+    </h1>
+    <p class="lede">An aggressive training system built on raw fundamentals — chest, back, legs, shoulders, core and push. Real exercises. Real form. Zero filler.</p>
+    <div class="cta-row">
+      <a class="btn big cta-shimmer" href="#exercises">Enter The Forge</a>
+      <a class="btn ghost" href="#form">Learn Form</a>
+    </div>
+    <div class="stats">
+      <div><b>40+</b><span>Exercises</span></div>
+      <div><b>6</b><span>Muscle Groups</span></div>
+      <div><b>0</b><span>Excuses</span></div>
+    </div>
+  </div>
+  <div class="smoke smoke-1"></div>
+  <div class="smoke smoke-2"></div>
+</section>
+
+<!-- EXERCISES -->
+<section id="exercises" class="section">
+  <header class="section-head fade-up">
+    <h2 class="display">CHOOSE YOUR <span class="ember">BATTLE</span></h2>
+    <p>Pick a muscle group. Each card opens a full breakdown with animated demo, sets, reps and cues.</p>
+  </header>
+  <div class="grid" id="exerciseGrid"></div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs" class="section alt">
+  <header class="section-head fade-up">
+    <h2 class="display">FORGED <span class="ember">PROGRAMS</span></h2>
+    <p>Structured weekly splits for raw beginners and grinding intermediates.</p>
+  </header>
+  <div class="programs">
+    <article class="prog card-hover">
+      <div class="prog-tag">Beginner</div>
+      <h3>IRON BASE — 3 Day Full Body</h3>
+      <ul>
+        <li>Day 1 · Squat · Bench · Row</li>
+        <li>Day 2 · Deadlift · OHP · Pull-Up</li>
+        <li>Day 3 · Lunge · Dip · Plank</li>
+      </ul>
+      <p>4 weeks · 45 min sessions · build the engine.</p>
+    </article>
+    <article class="prog card-hover featured ember-glow">
+      <div class="prog-tag hot">Most Brutal</div>
+      <h3>FORGE SPLIT — 5 Day Push/Pull/Legs+</h3>
+      <ul>
+        <li>Push · Pull · Legs · Upper · Lower</li>
+        <li>Progressive overload tracked weekly</li>
+        <li>Conditioning finishers every session</li>
+      </ul>
+      <p>8 weeks · 60–75 min · forge real strength.</p>
+    </article>
+    <article class="prog card-hover">
+      <div class="prog-tag">Intermediate</div>
+      <h3>STEEL CORE — 4 Day Upper/Lower</h3>
+      <ul>
+        <li>Upper Heavy · Lower Heavy</li>
+        <li>Upper Volume · Lower Volume</li>
+        <li>Optional weekend conditioning</li>
+      </ul>
+      <p>6 weeks · 60 min · density + power.</p>
+    </article>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="form" class="section">
+  <header class="section-head fade-up">
+    <h2 class="display">PERFECT THE <span class="ember">FORM</span></h2>
+    <p>Bad reps build bad bodies. Drill these cues every set.</p>
+  </header>
+  <div class="form-grid">
+    <div class="form-card card-hover"><h4>Brace</h4><p>Big breath in, lock the core like a coiled spring before every rep.</p></div>
+    <div class="form-card card-hover"><h4>Tempo</h4><p>2 seconds down, 1 second up. Control owns the muscle.</p></div>
+    <div class="form-card card-hover"><h4>Range</h4><p>Full ROM or it doesn't count. Half reps build half a body.</p></div>
+    <div class="form-card card-hover"><h4>Mindset</h4><p>The last 3 reps are the only ones that matter. Earn them.</p></div>
+  </div>
+</section>
+
+<!-- ABOUT / CTA -->
+<section id="about" class="section alt">
+  <div class="about fade-up">
+    <h2 class="display">BUILT IN <span class="ember">FIRE</span>.</h2>
+    <p>IRONFORGE is a no-nonsense training hub for lifters who want raw, brutal, effective workouts. No supplements to sell, no fluff to scroll past — just movements, cues and the will to do the work.</p>
+    <a class="btn big cta-shimmer" href="#exercises">Start Forging</a>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>© <span id="yr"></span> IRONFORGE · Forge the body. Burn the weak.</span>
+</footer>
+
+<!-- MODAL -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card ember-glow" role="dialog" aria-modal="true">
+    <button class="modal-x" data-close aria-label="Close">✕</button>
+    <div class="modal-media">
+      <img id="mGif" alt="" />
+    </div>
+    <div class="modal-body">
+      <p class="kicker" id="mGroup"></p>
+      <h3 class="display" id="mName"></h3>
+      <p id="mDesc"></p>
+      <div class="meta">
+        <div><b id="mSets"></b><span>Sets</span></div>
+        <div><b id="mReps"></b><span>Reps</span></div>
+        <div><b id="mRest"></b><span>Rest</span></div>
+      </div>
+      <h4>Form cues</h4>
+      <ul id="mCues"></ul>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
